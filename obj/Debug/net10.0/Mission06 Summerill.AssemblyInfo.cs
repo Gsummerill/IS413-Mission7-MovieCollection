@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission06 Summerill")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23727ddc521abfa00ea20b1020e4b30037373ae3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission06 Summerill")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission06 Summerill")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
